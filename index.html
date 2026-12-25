@@ -1,677 +1,543 @@
 <!doctype html>
 <html lang="en-IN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#fff4ea" />
-    <meta
-      name="description"
-      content="Build your next big idea with FlyBotIot. Shop thoughtfully selected electronics, IoT modules, robotics parts and maker hardware across India."
-    />
-    <title>FlyBotIot — Hardware for What’s Next</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-    <link rel="icon" type="image/png" href="logo.png" />
-  </head>
-  <body>
-    <svg
-      class="svg-library"
-      xmlns="http://www.w3.org/2000/svg"
-      aria-hidden="true"
-    >
-      <symbol id="icon-search" viewBox="0 0 24 24">
-        <circle cx="10.8" cy="10.8" r="6.8" />
-        <path d="m16 16 5 5" />
-      </symbol>
-      <symbol id="icon-bag" viewBox="0 0 24 24">
-        <path d="M5 8h14l1 12H4L5 8Z" />
-        <path d="M9 9V6a3 3 0 0 1 6 0v3" />
-      </symbol>
-      <symbol id="icon-arrow" viewBox="0 0 24 24">
-        <path d="M4 12h15M13 5l7 7-7 7" />
-      </symbol>
-      <symbol id="icon-heart" viewBox="0 0 24 24">
-        <path
-          d="M20.4 8.7c0 4.1-8.4 10-8.4 10s-8.4-5.9-8.4-10a4.5 4.5 0 0 1 8.4-2.2 4.5 4.5 0 0 1 8.4 2.2Z"
-        />
-      </symbol>
-      <symbol id="icon-chip" viewBox="0 0 24 24">
-        <rect x="6" y="6" width="12" height="12" rx="2" />
-        <path d="M9 2v4m6-4v4m-6 12v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4" />
-      </symbol>
-      <symbol id="icon-truck" viewBox="0 0 24 24">
-        <path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z" />
-        <circle cx="7.5" cy="19" r="1.7" />
-        <circle cx="18" cy="19" r="1.7" />
-      </symbol>
-      <symbol id="icon-shield" viewBox="0 0 24 24">
-        <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
-        <path d="m9 12 2 2 4-4" />
-      </symbol>
-      <symbol id="icon-spark" viewBox="0 0 24 24">
-        <path
-          d="m12 2 1.8 7.2L21 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2Z"
-        />
-      </symbol>
-      <symbol id="icon-chat" viewBox="0 0 24 24">
-        <path
-          d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-7.5A7.5 7.5 0 1 1 20 11.5Z"
-        />
-        <path d="M8 11h.01M12 11h.01M16 11h.01" />
-      </symbol>
-      <symbol id="icon-instagram" viewBox="0 0 24 24">
-        <rect x="3" y="3" width="18" height="18" rx="5" />
-        <circle cx="12" cy="12" r="4" />
-        <path d="M17.5 6.5h.01" />
-      </symbol>
-      <symbol id="icon-youtube" viewBox="0 0 24 24">
-        <path
-          d="M21 7.5a2.7 2.7 0 0 0-1.9-1.9C17.4 5.2 12 5.2 12 5.2s-5.4 0-7.1.4A2.7 2.7 0 0 0 3 7.5a28 28 0 0 0-.4 4.5 28 28 0 0 0 .4 4.5 2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.1.4 7.1.4s5.4 0 7.1-.4a2.7 2.7 0 0 0 1.9-1.9 28 28 0 0 0 .4-4.5 28 28 0 0 0-.4-4.5Z"
-        />
-        <path d="m10 9 5 3-5 3V9Z" />
-      </symbol>
-      <symbol id="icon-menu" viewBox="0 0 24 24">
-        <path d="M4 7h16M4 12h16M4 17h16" />
-      </symbol>
-    </svg>
 
-    <div class="announcement-bar">
-      <div class="announcement-inner">
-        <span
-          ><span class="announcement-spark">✦</span> India’s hardware innovation
-          store</span
-        ><span class="announcement-center"
-          >Free shipping on selected orders
-          <span aria-hidden="true">·</span> Made for makers, delivered
-          pan-India</span
-        ><a href="#new-arrivals"
-          >Explore new drops <span aria-hidden="true">↗</span></a
-        >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#fff4ea" />
+  <meta name="description"
+    content="Build your next big idea with FlyBotIot. Shop thoughtfully selected electronics, IoT modules, robotics parts and maker hardware across India." />
+  <title>FlyBotIot — Hardware for What’s Next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo.png" />
+</head>
+
+<body>
+  <svg class="svg-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.8" />
+      <path d="m16 16 5 5" />
+    </symbol>
+    <symbol id="icon-bag" viewBox="0 0 24 24">
+      <path d="M5 8h14l1 12H4L5 8Z" />
+      <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 5l7 7-7 7" />
+    </symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M20.4 8.7c0 4.1-8.4 10-8.4 10s-8.4-5.9-8.4-10a4.5 4.5 0 0 1 8.4-2.2 4.5 4.5 0 0 1 8.4 2.2Z" />
+    </symbol>
+    <symbol id="icon-chip" viewBox="0 0 24 24">
+      <rect x="6" y="6" width="12" height="12" rx="2" />
+      <path d="M9 2v4m6-4v4m-6 12v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4" />
+    </symbol>
+    <symbol id="icon-truck" viewBox="0 0 24 24">
+      <path d="M3 6h11v11H3zM14 10h4l3 3v4h-7z" />
+      <circle cx="7.5" cy="19" r="1.7" />
+      <circle cx="18" cy="19" r="1.7" />
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" />
+      <path d="m9 12 2 2 4-4" />
+    </symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24">
+      <path d="m12 2 1.8 7.2L21 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8L12 2Z" />
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-7.5A7.5 7.5 0 1 1 20 11.5Z" />
+      <path d="M8 11h.01M12 11h.01M16 11h.01" />
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <path d="M17.5 6.5h.01" />
+    </symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24">
+      <path
+        d="M21 7.5a2.7 2.7 0 0 0-1.9-1.9C17.4 5.2 12 5.2 12 5.2s-5.4 0-7.1.4A2.7 2.7 0 0 0 3 7.5a28 28 0 0 0-.4 4.5 28 28 0 0 0 .4 4.5 2.7 2.7 0 0 0 1.9 1.9c1.7.4 7.1.4 7.1.4s5.4 0 7.1-.4a2.7 2.7 0 0 0 1.9-1.9 28 28 0 0 0 .4-4.5 28 28 0 0 0-.4-4.5Z" />
+      <path d="m10 9 5 3-5 3V9Z" />
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h16M4 17h16" />
+    </symbol>
+  </svg>
+
+  <div class="announcement-bar">
+    <div class="announcement-inner">
+      <span><span class="announcement-spark">✦</span> India’s hardware innovation
+        store</span><span class="announcement-center">Free shipping on selected orders
+        <span aria-hidden="true">·</span> Made for makers, delivered
+        pan-India</span><a href="#new-arrivals">Explore new drops <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="header-inner">
+      <input class="menu-toggle" type="checkbox" id="menu-toggle" aria-label="Toggle navigation menu" />
+      <a class="brand" href="#home" aria-label="FlyBotIot home"><img class="brand-logo" src="logo.png"
+          alt="FlyBotIot — Hardware for what’s next" /></a>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home">Home</a><a class="nav-link" href="#featured">Shop</a><a class="nav-link"
+          href="#categories">Categories</a><a class="nav-link" href="#new-arrivals">New arrivals</a><a class="nav-link"
+          href="#about">About us</a><a class="nav-link" href="#footer">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-action" href="#featured" aria-label="Search products"><svg>
+            <use href="#icon-search" />
+          </svg></a>
+        <button class="icon-action wishlist-trigger" type="button" aria-label="Open wishlist" aria-haspopup="dialog"
+          aria-controls="wishlist-dialog">
+          <svg>
+            <use href="#icon-heart" />
+          </svg>
+          <span class="wishlist-count" aria-live="polite">0</span></button>
+        <button class="cart-action cart-trigger" type="button" aria-label="Open cart, 0 items" aria-haspopup="dialog"
+          aria-controls="cart-dialog">
+          <svg>
+            <use href="#icon-bag" />
+          </svg><span>Cart</span><b class="cart-count" aria-live="polite">0</b>
+        </button>
+      </div>
+      <label class="menu-button" for="menu-toggle" aria-label="Open navigation menu"><svg>
+          <use href="#icon-menu" />
+        </svg></label>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-grid page-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> The maker’s supply station
+          </p>
+          <h1>BUILD.<br />INNOVATE.<br /><span>AUTOMATE.</span></h1>
+          <p class="hero-description">
+            Everything you need to bring your next big idea to life. Explore
+            premium electronics, IoT modules, robotics components and DIY
+            hardware.
+          </p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#featured">Explore products <svg>
+                <use href="#icon-arrow" />
+              </svg></a>
+          </div>
+          <div class="hero-proof">
+            <div class="avatar-stack" aria-hidden="true">
+              <span>R</span><span>A</span><span>K</span>
+            </div>
+            <p>
+              <strong>Built for curious minds</strong><br /><span>Join 12+ makers across India</span>
+            </p>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+              alt="Close-up of a detailed green circuit board and electronic components" fetchpriority="high" />
+            <div class="hero-image-shade"></div>
+            <span class="hero-coordinate">FB / LAB—001<br />19°04' N · 72°52' E</span>
+            <div class="hero-image-caption">
+              <span class="live-dot"></span> COMPONENTS FOR YOUR NEXT BIG
+              THING
+            </div>
+          </div>
+          <div class="hero-floating-chip">
+            <span class="chip-icon"><svg>
+                <use href="#icon-chip" />
+              </svg></span><span><b>INNOVATION,</b><br />one component at a time.</span><span
+              class="chip-arrow">↗</span>
+          </div>
+          <div class="hero-orbit orbit-one"></div>
+          <div class="hero-orbit orbit-two"></div>
+          <div class="hero-side-label">IDEAS IN / IMPACT OUT</div>
+        </div>
+      </div>
+      <div class="hero-bottom page-wrap">
+        <span>HARDWARE, WITHOUT THE HASSLE</span>
+        <div class="hero-bottom-note">
+          <span class="scroll-cue"></span> Scroll to explore
+        </div>
+        <span>DESIGNED FOR THE DO-ERS <b>✳</b></span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="FlyBotIot highlights">
+      <div class="ticker-track">
+        <span>BUILD SOMETHING BRILLIANT</span><b>✳</b><span>COMPONENTS WITH POTENTIAL</span><b>✳</b><span>MADE FOR
+          MAKERS</span><b>✳</b><span>IDEAS INTO REALITY</span><b>✳</b><span>BUILD SOMETHING
+          BRILLIANT</span><b>✳</b><span>COMPONENTS WITH POTENTIAL</span><b>✳</b><span>MADE FOR
+          MAKERS</span><b>✳</b><span>IDEAS INTO REALITY</span><b>✳</b>
       </div>
     </div>
-    <header class="site-header">
-      <div class="header-inner">
-        <input
-          class="menu-toggle"
-          type="checkbox"
-          id="menu-toggle"
-          aria-label="Toggle navigation menu"
-        />
-        <a class="brand" href="#home" aria-label="FlyBotIot home"
-          ><img
-            class="brand-logo"
-            src="logo.png"
-            alt="FlyBotIot — Hardware for what’s next"
-        /></a>
-        <nav class="primary-nav" aria-label="Main navigation">
-          <a class="nav-link active" href="#home">Home</a
-          ><a class="nav-link" href="#featured">Shop</a
-          ><a class="nav-link" href="#categories">Categories</a
-          ><a class="nav-link" href="#new-arrivals">New arrivals</a
-          ><a class="nav-link" href="#about">About us</a
-          ><a class="nav-link" href="#footer">Contact</a>
-        </nav>
-        <div class="header-actions">
-          <a class="icon-action" href="#featured" aria-label="Search products"
-            ><svg><use href="#icon-search" /></svg></a
-          ><button
-            class="icon-action wishlist-trigger"
-            type="button"
-            aria-label="Open wishlist"
-            aria-haspopup="dialog"
-            aria-controls="wishlist-dialog"
-          >
-            <svg><use href="#icon-heart" /></svg
-            ><span class="wishlist-count" aria-live="polite">0</span></button
-          ><button
-            class="cart-action cart-trigger"
-            type="button"
-            aria-label="Open cart, 0 items"
-            aria-haspopup="dialog"
-            aria-controls="cart-dialog"
-          >
-            <svg><use href="#icon-bag" /></svg><span>Cart</span
-            ><b class="cart-count" aria-live="polite">0</b>
-          </button>
-        </div>
-        <label
-          class="menu-button"
-          for="menu-toggle"
-          aria-label="Open navigation menu"
-          ><svg><use href="#icon-menu" /></svg
-        ></label>
-      </div>
-    </header>
 
-    <main>
-      <section class="hero-section" id="home">
-        <div class="hero-grid page-wrap">
-          <div class="hero-copy">
-            <p class="eyebrow">
-              <span class="eyebrow-line"></span> The maker’s supply station
-            </p>
-            <h1>BUILD.<br />INNOVATE.<br /><span>AUTOMATE.</span></h1>
-            <p class="hero-description">
-              Everything you need to bring your next big idea to life. Explore
-              premium electronics, IoT modules, robotics components and DIY
-              hardware.
-            </p>
-            <div class="hero-buttons">
-              <a class="button button-primary" href="#featured"
-                >Explore products <svg><use href="#icon-arrow" /></svg></a
-              >
-            </div>
-            <div class="hero-proof">
-              <div class="avatar-stack" aria-hidden="true">
-                <span>R</span><span>A</span><span>K</span>
-              </div>
-              <p>
-                <strong>Built for curious minds</strong><br /><span
-                  >Join 12+ makers across India</span
-                >
-              </p>
-            </div>
-          </div>
-          <div class="hero-visual">
-            <div class="hero-image-frame">
-              <img
-                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
-                alt="Close-up of a detailed green circuit board and electronic components"
-                fetchpriority="high"
-              />
-              <div class="hero-image-shade"></div>
-              <span class="hero-coordinate"
-                >FB / LAB—001<br />19°04' N · 72°52' E</span
-              >
-              <div class="hero-image-caption">
-                <span class="live-dot"></span> COMPONENTS FOR YOUR NEXT BIG
-                THING
-              </div>
-            </div>
-            <div class="hero-floating-chip">
-              <span class="chip-icon"
-                ><svg><use href="#icon-chip" /></svg></span
-              ><span><b>INNOVATION,</b><br />one component at a time.</span
-              ><span class="chip-arrow">↗</span>
-            </div>
-            <div class="hero-orbit orbit-one"></div>
-            <div class="hero-orbit orbit-two"></div>
-            <div class="hero-side-label">IDEAS IN / IMPACT OUT</div>
-          </div>
-        </div>
-        <div class="hero-bottom page-wrap">
-          <span>HARDWARE, WITHOUT THE HASSLE</span>
-          <div class="hero-bottom-note">
-            <span class="scroll-cue"></span> Scroll to explore
-          </div>
-          <span>DESIGNED FOR THE DO-ERS <b>✳</b></span>
-        </div>
-      </section>
-
-      <div class="ticker" aria-label="FlyBotIot highlights">
-        <div class="ticker-track">
-          <span>BUILD SOMETHING BRILLIANT</span><b>✳</b
-          ><span>COMPONENTS WITH POTENTIAL</span><b>✳</b
-          ><span>MADE FOR MAKERS</span><b>✳</b><span>IDEAS INTO REALITY</span
-          ><b>✳</b><span>BUILD SOMETHING BRILLIANT</span><b>✳</b
-          ><span>COMPONENTS WITH POTENTIAL</span><b>✳</b
-          ><span>MADE FOR MAKERS</span><b>✳</b><span>IDEAS INTO REALITY</span
-          ><b>✳</b>
-        </div>
-      </div>
-
-      <section class="section categories-section page-wrap" id="categories">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">
-              <span class="eyebrow-line"></span> Find your starting point
-            </p>
-            <h2>EXPLORE OUR <span>UNIVERSE</span></h2>
-          </div>
-          <p class="section-intro">
-            From the first blink of an LED to a fully autonomous machine find
-            the parts that move your project forward.
-          </p>
-        </div>
-        <div class="category-grid">
-          <a class="category-card category-tall" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Small mobile robot with sensors and wheels"
-              loading="lazy"
-            /><span class="category-number">01 / CONTROL</span
-            ><span class="category-content"
-              ><b>Microcontrollers</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Modern technology workspace with wireless devices"
-              loading="lazy"
-            /><span class="category-number">02 / CONNECT</span
-            ><span class="category-content"
-              ><b>IoT &amp; wireless</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Engineer working with electronic parts at a workbench"
-              loading="lazy"
-            /><span class="category-number">03 / DISCOVER</span
-            ><span class="category-content"
-              ><b>Sensors &amp; modules</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Industrial automation robot arm in a workshop"
-              loading="lazy"
-            /><span class="category-number">04 / MOVE</span
-            ><span class="category-content"
-              ><b>Robotics &amp; automation</b
-              ><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Macro view of a printed circuit board"
-              loading="lazy"
-            /><span class="category-number">05 / CREATE</span
-            ><span class="category-content"
-              ><b>Development boards</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Technician testing a precision motor and electronic equipment"
-              loading="lazy"
-            /><span class="category-number">06 / DRIVE</span
-            ><span class="category-content"
-              ><b>Motors &amp; drivers</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Electronic gadgets and small technology components arranged together"
-              loading="lazy"
-            /><span class="category-number">07 / POWER</span
-            ><span class="category-content"
-              ><b>Power &amp; batteries</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-          <a class="category-card" href="#featured"
-            ><img
-              src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
-              alt="Glowing electronic circuitry and computer components"
-              loading="lazy"
-            /><span class="category-number">08 / ALL THE DETAILS</span
-            ><span class="category-content"
-              ><b>Electronic components</b><span>Explore <i>↗</i></span></span
-            ></a
-          >
-        </div>
-      </section>
-
-      <section class="section featured-section" id="featured">
-        <div class="page-wrap">
-          <div class="section-heading product-heading">
-            <div>
-              <p class="eyebrow">
-                <span class="eyebrow-line"></span> Maker-tested essentials
-              </p>
-              <h2>HARDWARE THAT<br /><span>POWERS IDEAS</span></h2>
-            </div>
-            <div class="product-heading-aside">
-              <p>
-                Reliable building blocks for prototypes, classrooms and your
-                next late-night breakthrough.
-              </p>
-            </div>
-          </div>
-
-          <div class="product-grid" id="product-grid" aria-live="polite">
-            <p class="catalog-status">Loading products…</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="promo-section page-wrap" aria-labelledby="promo-title">
-        <div class="promo-card">
-          <div class="promo-copy">
-            <p class="eyebrow eyebrow-light">
-              <span class="eyebrow-line"></span> Your workbench is waiting
-            </p>
-            <h2 id="promo-title">
-              YOUR NEXT BIG<br />PROJECT <span>STARTS HERE.</span>
-            </h2>
-            <p>
-              From your first circuit to your next intelligent robot, get the
-              hardware that makes innovation possible.
-            </p>
-            <a class="button button-light" href="#featured"
-              >Explore collection <svg><use href="#icon-arrow" /></svg
-            ></a>
-          </div>
-          <div class="promo-art">
-            <img
-              src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
-              alt="Electronics prototyping setup with components ready for a new project"
-              loading="lazy"
-            /><span class="promo-stamp"
-              >MAKE<br />IT<br />REAL<span>✳</span></span
-            ><span class="promo-caption"
-              >FIG. 02 — THE BEGINNING OF SOMETHING</span
-            >
-          </div>
-          <span class="promo-grid-mark" aria-hidden="true">FB—02</span>
-        </div>
-      </section>
-
-      <section class="section benefits-section page-wrap" id="about">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">
-              <span class="eyebrow-line"></span> Good builds start with good
-              parts
-            </p>
-            <h2>WHY BUILD WITH <span>US?</span></h2>
-          </div>
-          <p class="section-intro">
-            We’re makers too. So we make the sourcing part feel just as good as
-            the building part.
-          </p>
-        </div>
-        <div class="benefit-grid">
-          <article class="benefit-card">
-            <span class="benefit-icon"
-              ><svg><use href="#icon-shield" /></svg></span
-            ><span class="benefit-index">01</span>
-            <h3>Quality-tested hardware</h3>
-            <p>
-              Thoughtfully selected essentials, so your prototypes get a
-              dependable start.
-            </p>
-          </article>
-          <article class="benefit-card">
-            <span class="benefit-icon"
-              ><svg><use href="#icon-spark" /></svg></span
-            ><span class="benefit-index">02</span>
-            <h3>Maker-friendly pricing</h3>
-            <p>
-              More room in your budget for the experiments that make a project
-              yours.
-            </p>
-          </article>
-          <article class="benefit-card">
-            <span class="benefit-icon"
-              ><svg><use href="#icon-truck" /></svg></span
-            ><span class="benefit-index">03</span>
-            <h3>Pan-India delivery</h3>
-            <p>
-              Your next project, on its way—wherever your workbench happens to
-              be.
-            </p>
-          </article>
-          <article class="benefit-card">
-            <span class="benefit-icon"
-              ><svg><use href="#icon-chat" /></svg></span
-            ><span class="benefit-index">04</span>
-            <h3>Support for every maker</h3>
-            <p>
-              From “what does this pin do?” to “it finally works!” we’re here to
-              help.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section arrivals-section" id="new-arrivals">
-        <div class="page-wrap">
-          <div class="section-heading arrivals-heading">
-            <div>
-              <p class="eyebrow">
-                <span class="eyebrow-line"></span> Fresh from the workbench
-              </p>
-              <h2>NEW ON THE <span>BENCH</span></h2>
-            </div>
-          </div>
-          <div class="arrival-grid" id="arrival-grid" aria-live="polite">
-            <p class="catalog-status">Loading new arrivals…</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="community-section page-wrap">
-        <div class="community-card">
-          <div class="community-copy">
-            <p class="eyebrow eyebrow-light">
-              <span class="eyebrow-line"></span> The build is better together
-            </p>
-            <h2>
-              MADE FOR THE<br />BUILDERS.
-              <span>POWERED BY<br />CURIOSITY.</span>
-            </h2>
-            <p>
-              Whether you’re building your first IoT project or developing your
-              next robotics innovation, FlyBotIot is here to power your journey.
-            </p>
-            <a
-              class="button button-light"
-              href="mailto:hello@flybotiot.in?subject=FlyBotIot%20Community"
-              >Join the community <svg><use href="#icon-arrow" /></svg
-            ></a>
-          </div>
-          <div class="community-visual">
-            <img
-              src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
-              alt="A group of makers sharing ideas around a collaborative project"
-              loading="lazy"
-            />
-            <div class="community-overlay">
-              <span>YOU BRING THE IDEA.</span
-              ><b>WE’LL BRING THE<br />BUILDING BLOCKS.</b
-              ><span class="community-spark">✳</span>
-            </div>
-          </div>
-          <div class="community-foot">
-            <span>FLYBOTIOT MAKER COMMUNITY</span
-            ><span>OPEN TO EVERY CURIOUS MIND <b>↗</b></span>
-          </div>
-        </div>
-      </section>
-
-      <section class="newsletter-section">
-        <div class="newsletter-inner page-wrap">
-          <div class="newsletter-symbol">
-            <svg><use href="#icon-spark" /></svg>
-          </div>
-          <div class="newsletter-copy">
-            <p class="eyebrow">
-              <span class="eyebrow-line"></span> Signals from the workbench
-            </p>
-            <h2>STAY CONNECTED WITH <span>INNOVATION</span></h2>
-            <p>
-              New drops, project inspiration and useful maker notes. No noise,
-              just good signals.
-            </p>
-          </div>
-          <form class="newsletter-form">
-            <label class="visually-hidden" for="newsletter-email"
-              >Your email address</label
-            ><input
-              id="newsletter-email"
-              type="email"
-              placeholder="Your email address"
-              autocomplete="email"
-            /><button type="button">Subscribe <span>↗</span></button
-            ><small
-              >Visual-only preview; newsletter signup is not connected.</small
-            >
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <dialog
-      class="wishlist-dialog"
-      id="wishlist-dialog"
-      aria-labelledby="wishlist-title"
-    >
-      <div class="wishlist-modal-header">
+    <section class="section categories-section page-wrap" id="categories">
+      <div class="section-heading">
         <div>
           <p class="eyebrow">
-            <span class="eyebrow-line"></span> Saved for later
+            <span class="eyebrow-line"></span> Find your starting point
           </p>
-          <h2 id="wishlist-title">
-            YOUR WISHLIST <span class="wishlist-modal-count">(0)</span>
-          </h2>
+          <h2>EXPLORE OUR <span>UNIVERSE</span></h2>
         </div>
-        <button
-          class="wishlist-close"
-          type="button"
-          aria-label="Close wishlist"
-        >
-          ×
-        </button>
+        <p class="section-intro">
+          From the first blink of an LED to a fully autonomous machine find
+          the parts that move your project forward.
+        </p>
       </div>
-      <p class="wishlist-modal-intro">
-        Keep your next great build within reach.
-      </p>
-      <div class="wishlist-items" aria-live="polite"></div>
-      <div class="wishlist-empty">
-        <span class="wishlist-empty-icon"
-          ><svg><use href="#icon-heart" /></svg
-        ></span>
-        <h3>Your wishlist is waiting</h3>
-        <p>Tap the heart on a product to save it here for your next project.</p>
-        <button class="button button-primary wishlist-browse" type="button">
-          Explore products <svg><use href="#icon-arrow" /></svg>
-        </button>
+      <div class="category-grid">
+        <a class="category-card category-tall" href="#featured"><img
+            src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Small mobile robot with sensors and wheels" loading="lazy" /><span class="category-number">01 /
+            CONTROL</span><span class="category-content"><b>Microcontrollers</b><span>Explore <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Modern technology workspace with wireless devices" loading="lazy" /><span class="category-number">02 /
+            CONNECT</span><span class="category-content"><b>IoT &amp; wireless</b><span>Explore
+              <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Engineer working with electronic parts at a workbench" loading="lazy" /><span
+            class="category-number">03 / DISCOVER</span><span class="category-content"><b>Sensors &amp;
+              modules</b><span>Explore <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Industrial automation robot arm in a workshop" loading="lazy" /><span class="category-number">04 /
+            MOVE</span><span class="category-content"><b>Robotics &amp; automation</b><span>Explore
+              <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Macro view of a printed circuit board" loading="lazy" /><span class="category-number">05 /
+            CREATE</span><span class="category-content"><b>Development boards</b><span>Explore
+              <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Technician testing a precision motor and electronic equipment" loading="lazy" /><span
+            class="category-number">06 / DRIVE</span><span class="category-content"><b>Motors &amp;
+              drivers</b><span>Explore <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Electronic gadgets and small technology components arranged together" loading="lazy" /><span
+            class="category-number">07 / POWER</span><span class="category-content"><b>Power &amp;
+              batteries</b><span>Explore <i>↗</i></span></span></a>
+        <a class="category-card" href="#featured"><img
+            src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=780&amp;q=80"
+            alt="Glowing electronic circuitry and computer components" loading="lazy" /><span class="category-number">08
+            / ALL THE DETAILS</span><span class="category-content"><b>Electronic components</b><span>Explore
+              <i>↗</i></span></span></a>
       </div>
-      <div class="wishlist-modal-footer">
-        <span>Saved on this device</span
-        ><button type="button" class="wishlist-clear" hidden>
-          Clear wishlist
-        </button>
+    </section>
+
+    <section class="section featured-section" id="featured">
+      <div class="page-wrap">
+        <div class="section-heading product-heading">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span> Maker-tested essentials
+            </p>
+            <h2>HARDWARE THAT<br /><span>POWERS IDEAS</span></h2>
+          </div>
+          <div class="product-heading-aside">
+            <p>
+              Reliable building blocks for prototypes, classrooms and your
+              next late-night breakthrough.
+            </p>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="catalog-status">Loading products…</p>
+        </div>
       </div>
-    </dialog>
-    <dialog
-      class="wishlist-dialog cart-dialog"
-      id="cart-dialog"
-      aria-labelledby="cart-title"
-    >
-      <div class="wishlist-modal-header">
-        <div>
-          <p class="eyebrow">
-            <span class="eyebrow-line"></span> Your build starts here
+    </section>
+
+    <section class="promo-section page-wrap" aria-labelledby="promo-title">
+      <div class="promo-card">
+        <div class="promo-copy">
+          <p class="eyebrow eyebrow-light">
+            <span class="eyebrow-line"></span> Your workbench is waiting
           </p>
-          <h2 id="cart-title">
-            YOUR CART <span class="cart-modal-count">(0)</span>
+          <h2 id="promo-title">
+            YOUR NEXT BIG<br />PROJECT <span>STARTS HERE.</span>
           </h2>
-        </div>
-        <button
-          class="wishlist-close cart-close"
-          type="button"
-          aria-label="Close cart"
-        >
-          ×
-        </button>
-      </div>
-      <p class="wishlist-modal-intro">
-        Review your picks and adjust quantities.
-      </p>
-      <div class="cart-items" aria-live="polite"></div>
-      <div class="cart-empty wishlist-empty">
-        <span class="wishlist-empty-icon"
-          ><svg><use href="#icon-bag" /></svg
-        ></span>
-        <h3>Your cart is ready for a project</h3>
-        <p>Add components from the product grid and they’ll show up here.</p>
-        <button class="button button-primary cart-browse" type="button">
-          Explore products <svg><use href="#icon-arrow" /></svg>
-        </button>
-      </div>
-      <div class="cart-summary">
-        <span>Subtotal</span><strong class="cart-subtotal">₹0</strong>
-      </div>
-      <div class="wishlist-modal-footer">
-        <span>Saved on this device</span
-        ><button type="button" class="cart-clear wishlist-clear" hidden>
-          Clear cart
-        </button>
-      </div>
-      <button
-        class="button button-primary cart-checkout"
-        type="button"
-        disabled
-      >
-        Checkout unavailable
-      </button>
-    </dialog>
-    <script src="main.js" defer></script>
-    <footer class="site-footer" id="footer">
-      <div class="footer-main page-wrap">
-        <div class="footer-brand-column">
-          <a class="brand brand-footer" href="#home" aria-label="FlyBotIot home"
-            ><span class="brand-logo-frame"
-              ><img
-                class="brand-logo"
-                src="logo.png"
-                alt="FlyBotIot — Hardware for what’s next" /></span
-          ></a>
           <p>
-            Good ideas deserve great components. We help India’s makers turn
-            “what if?” into “it works!”
+            From your first circuit to your next intelligent robot, get the
+            hardware that makes innovation possible.
           </p>
-          <div class="social-links">
-            <a href="https://www.instagram.com/" aria-label="Instagram"
-              ><svg><use href="#icon-instagram" /></svg></a
-            ><a href="mailto:hello@flybotiot.in" aria-label="Email FlyBotIot"
-              ><svg><use href="#icon-chat" /></svg
-            ></a>
+          <a class="button button-light" href="#featured">Explore collection <svg>
+              <use href="#icon-arrow" />
+            </svg></a>
+        </div>
+        <div class="promo-art">
+          <img
+            src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+            alt="Electronics prototyping setup with components ready for a new project" loading="lazy" /><span
+            class="promo-stamp">MAKE<br />IT<br />REAL<span>✳</span></span><span class="promo-caption">FIG. 02 — THE
+            BEGINNING OF SOMETHING</span>
+        </div>
+        <span class="promo-grid-mark" aria-hidden="true">FB—02</span>
+      </div>
+    </section>
+
+    <section class="section benefits-section page-wrap" id="about">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> Good builds start with good
+            parts
+          </p>
+          <h2>WHY BUILD WITH <span>US?</span></h2>
+        </div>
+        <p class="section-intro">
+          We’re makers too. So we make the sourcing part feel just as good as
+          the building part.
+        </p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <span class="benefit-icon"><svg>
+              <use href="#icon-shield" />
+            </svg></span><span class="benefit-index">01</span>
+          <h3>Quality-tested hardware</h3>
+          <p>
+            Thoughtfully selected essentials, so your prototypes get a
+            dependable start.
+          </p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><svg>
+              <use href="#icon-spark" />
+            </svg></span><span class="benefit-index">02</span>
+          <h3>Maker-friendly pricing</h3>
+          <p>
+            More room in your budget for the experiments that make a project
+            yours.
+          </p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><svg>
+              <use href="#icon-truck" />
+            </svg></span><span class="benefit-index">03</span>
+          <h3>Pan-India delivery</h3>
+          <p>
+            Your next project, on its way—wherever your workbench happens to
+            be.
+          </p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon"><svg>
+              <use href="#icon-chat" />
+            </svg></span><span class="benefit-index">04</span>
+          <h3>Support for every maker</h3>
+          <p>
+            From “what does this pin do?” to “it finally works!” we’re here to
+            help.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section arrivals-section" id="new-arrivals">
+      <div class="page-wrap">
+        <div class="section-heading arrivals-heading">
+          <div>
+            <p class="eyebrow">
+              <span class="eyebrow-line"></span> Fresh from the workbench
+            </p>
+            <h2>NEW ON THE <span>BENCH</span></h2>
           </div>
         </div>
-        <div class="footer-links">
-          <h3>Explore</h3>
-          <a href="#home">Home</a><a href="#featured">Shop all</a
-          ><a href="#categories">Categories</a
-          ><a href="#new-arrivals">New arrivals</a
-          ><a href="#about">Our story</a>
-        </div>
-        <div class="footer-links">
-          <h3>Popular categories</h3>
-          <a href="#categories">Development boards</a
-          ><a href="#categories">IoT &amp; wireless</a
-          ><a href="#categories">Sensors &amp; modules</a
-          ><a href="#categories">Robotics</a
-          ><a href="#categories">Motors &amp; drivers</a>
-        </div>
-        <div class="footer-links footer-contact">
-          <h3>Say hello</h3>
-          <p>Questions, project ideas, or just want to talk hardware?</p>
-          <a href="mailto:hello@flybotiot.in">hello@flybotiot.in</a
-          ><span>India · Shipping pan-India</span
-          ><span class="contact-status"><i></i> Here to help makers</span>
+        <div class="arrival-grid" id="arrival-grid" aria-live="polite">
+          <p class="catalog-status">Loading new arrivals…</p>
         </div>
       </div>
-      <div class="footer-bottom page-wrap">
-        <span>© 2026 FlyBotIot. Made for the makers of tomorrow.</span
-        ><span
-          >Frontend demo · Cart works locally; checkout and order placement are
-          not connected.</span
-        ><a href="#home">Back to top ↑</a>
+    </section>
+
+    <section class="community-section page-wrap">
+      <div class="community-card">
+        <div class="community-copy">
+          <p class="eyebrow eyebrow-light">
+            <span class="eyebrow-line"></span> The build is better together
+          </p>
+          <h2>
+            MADE FOR THE<br />BUILDERS.
+            <span>POWERED BY<br />CURIOSITY.</span>
+          </h2>
+          <p>
+            Whether you’re building your first IoT project or developing your
+            next robotics innovation, FlyBotIot is here to power your journey.
+          </p>
+          <a class="button button-light" href="mailto:hello@flybotiot.in?subject=FlyBotIot%20Community">Join the
+            community <svg>
+              <use href="#icon-arrow" />
+            </svg></a>
+        </div>
+        <div class="community-visual">
+          <img
+            src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+            alt="A group of makers sharing ideas around a collaborative project" loading="lazy" />
+          <div class="community-overlay">
+            <span>YOU BRING THE IDEA.</span><b>WE’LL BRING THE<br />BUILDING BLOCKS.</b><span
+              class="community-spark">✳</span>
+          </div>
+        </div>
+        <div class="community-foot">
+          <span>FLYBOTIOT MAKER COMMUNITY</span><span>OPEN TO EVERY CURIOUS MIND <b>↗</b></span>
+        </div>
       </div>
-    </footer>
-  </body>
+    </section>
+
+    <section class="newsletter-section">
+      <div class="newsletter-inner page-wrap">
+        <div class="newsletter-symbol">
+          <svg>
+            <use href="#icon-spark" />
+          </svg>
+        </div>
+        <div class="newsletter-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span> Signals from the workbench
+          </p>
+          <h2>STAY CONNECTED WITH <span>INNOVATION</span></h2>
+          <p>
+            New drops, project inspiration and useful maker notes. No noise,
+            just good signals.
+          </p>
+        </div>
+        <form class="newsletter-form">
+          <label class="visually-hidden" for="newsletter-email">Your email address</label><input id="newsletter-email"
+            type="email" placeholder="Your email address" autocomplete="email" /><button type="button">Subscribe
+            <span>↗</span></button><small>Visual-only preview; newsletter signup is not connected.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="wishlist-dialog" id="wishlist-dialog" aria-labelledby="wishlist-title">
+    <div class="wishlist-modal-header">
+      <div>
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span> Saved for later
+        </p>
+        <h2 id="wishlist-title">
+          YOUR WISHLIST <span class="wishlist-modal-count">(0)</span>
+        </h2>
+      </div>
+      <button class="wishlist-close" type="button" aria-label="Close wishlist">
+        ×
+      </button>
+    </div>
+    <p class="wishlist-modal-intro">
+      Keep your next great build within reach.
+    </p>
+    <div class="wishlist-items" aria-live="polite"></div>
+    <div class="wishlist-empty">
+      <span class="wishlist-empty-icon"><svg>
+          <use href="#icon-heart" />
+        </svg></span>
+      <h3>Your wishlist is waiting</h3>
+      <p>Tap the heart on a product to save it here for your next project.</p>
+      <button class="button button-primary wishlist-browse" type="button">
+        Explore products <svg>
+          <use href="#icon-arrow" />
+        </svg>
+      </button>
+    </div>
+    <div class="wishlist-modal-footer">
+      <span>Saved on this device</span><button type="button" class="wishlist-clear" hidden>
+        Clear wishlist
+      </button>
+    </div>
+  </dialog>
+  <dialog class="wishlist-dialog cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+    <div class="wishlist-modal-header">
+      <div>
+        <p class="eyebrow">
+          <span class="eyebrow-line"></span> Your build starts here
+        </p>
+        <h2 id="cart-title">
+          YOUR CART <span class="cart-modal-count">(0)</span>
+        </h2>
+      </div>
+      <button class="wishlist-close cart-close" type="button" aria-label="Close cart">
+        ×
+      </button>
+    </div>
+    <p class="wishlist-modal-intro">
+      Review your picks and adjust quantities.
+    </p>
+    <div class="cart-items" aria-live="polite"></div>
+    <div class="cart-empty wishlist-empty">
+      <span class="wishlist-empty-icon"><svg>
+          <use href="#icon-bag" />
+        </svg></span>
+      <h3>Your cart is ready for a project</h3>
+      <p>Add components from the product grid and they’ll show up here.</p>
+      <button class="button button-primary cart-browse" type="button">
+        Explore products <svg>
+          <use href="#icon-arrow" />
+        </svg>
+      </button>
+    </div>
+    <div class="cart-summary">
+      <span>Subtotal</span><strong class="cart-subtotal">₹0</strong>
+    </div>
+    <div class="wishlist-modal-footer">
+      <span>Saved on this device</span><button type="button" class="cart-clear wishlist-clear" hidden>
+        Clear cart
+      </button>
+    </div>
+    <button class="button button-primary cart-checkout" type="button" disabled>
+      Checkout unavailable
+    </button>
+  </dialog>
+  <script src="main.js" defer></script>
+  <footer class="site-footer" id="footer">
+    <div class="footer-main page-wrap">
+      <div class="footer-brand-column">
+        <a class="brand brand-footer" href="#home" aria-label="FlyBotIot home"><span class="brand-logo-frame"><img
+              class="brand-logo" src="logo.png" alt="FlyBotIot — Hardware for what’s next" /></span></a>
+        <p>
+          Good ideas deserve great components. We help India’s makers turn
+          “what if?” into “it works!”
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" aria-label="Instagram"><svg>
+              <use href="#icon-instagram" />
+            </svg></a><a href="mailto:hello@flybotiot.in" aria-label="Email FlyBotIot"><svg>
+              <use href="#icon-chat" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Explore</h3>
+        <a href="#home">Home</a><a href="#featured">Shop all</a><a href="#categories">Categories</a><a
+          href="#new-arrivals">New arrivals</a><a href="#about">Our story</a>
+      </div>
+      <div class="footer-links">
+        <h3>Popular categories</h3>
+        <a href="#categories">Development boards</a><a href="#categories">IoT &amp; wireless</a><a
+          href="#categories">Sensors &amp; modules</a><a href="#categories">Robotics</a><a href="#categories">Motors
+          &amp; drivers</a>
+      </div>
+      <div class="footer-links footer-contact">
+        <h3>Say hello</h3>
+        <p>Questions, project ideas, or just want to talk hardware?</p>
+        <a href="mailto:hello@flybotiot.in">hello@flybotiot.in</a><span>India · Shipping pan-India</span><span
+          class="contact-status"><i></i> Here to help makers</span>
+      </div>
+    </div>
+    <div class="footer-bottom page-wrap">
+      <span>© 2026 FlyBotIot. Made for the makers of tomorrow.</span><span>Frontend demo · Cart works locally; checkout
+        and order placement are
+        not connected.</span><a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+
 </html>
